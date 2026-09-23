@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e77dd898bf1af19fd422a300",
+  "owner": "kcmgexnmk",
+  "repo": "page-a0bb85b81d676a9ad6cbdc53",
+  "title": "娃哈哈",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a0bb85b81d676a9ad6cbdc53",
+      "a": "娃哈哈",
+      "b": "机场官网线路发布页",
+      "entity": "娃哈哈",
+      "brand": "娃哈哈",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "79213dce933aeff35db351fd3050bc9caf58d6396b55bf9fbe53cf27bcaa9f25",
+      "content": {
+        "primary_entity": "娃哈哈",
+        "keyword1": "娃哈哈",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择匹配客户端，桌面端与移动端分别有推荐方案，先确认平台再导入订阅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "按流程选择套餐并完成订阅配置，即可开始使用。",
+          "AI_CLOSING_TITLE": "选择适合你的方案",
+          "AI_DESCRIPTION": "，围绕设备数量与流量需求划分套餐，基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并含 IPLC 专线，团队版每月 1000GB 支持 20 台设备。按年付更划算，基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。",
+          "AI_FAQ_ANSWER_1": "每月 100GB 流量，最多 3 台设备同时在线，包含基础流媒体解锁与普通线路节点池，适合轻度使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版每月 300GB 流量，支持 5 台设备同时在线，提供全节点原生流媒体解锁、IPLC 专线游戏加速优化和 7x24 优先工单支持。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台。可以根据常用设备数量选择对应套餐。",
+          "AI_FAQ_ANSWER_4": "可以。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。如果长期使用，年付比按月付费更节省。",
+          "AI_FAQ_ANSWER_5": "在客户端配置页面导入订阅链接，选择对应节点后保存即可。具体步骤可参考各客户端的配置文档。",
+          "AI_FAQ_INTRO": "套餐差异、设备限制与订阅导入。",
+          "AI_FAQ_QUESTION_1": "基础版包含哪些权益？",
+          "AI_FAQ_QUESTION_2": "旗舰版适合什么场景？",
+          "AI_FAQ_QUESTION_3": "套餐最多支持几台设备？",
+          "AI_FAQ_QUESTION_4": "可以按年付费吗？",
+          "AI_FAQ_QUESTION_5": "如何导入订阅？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量、设备数量和线路类型三个角度，帮你快速判断适合的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按实际用量选择。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，覆盖个人到团队场景。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线，团队版提供 VIP 高带宽节点，按需求匹配。",
+          "AI_FEATURE_TITLE_1": "按月流量选择",
+          "AI_FEATURE_TITLE_2": "按设备数量选择",
+          "AI_FEATURE_TITLE_3": "按线路类型选择",
+          "AI_GUIDE_INTRO": "选择服务、确认适配要求、按客户端文档配置订阅，三步完成。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "娃哈哈提供多种海外加速套餐，覆盖基础流媒体到团队专线，按设备数量与流量需求划分方案，便于根据实际使用场景选择。",
+          "AI_HERO_SUBTITLE": "按需选择加速方案",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备区分",
+          "AI_HIGHLIGHT_2": "旗舰版支持 5 台设备在线",
+          "AI_HIGHLIGHT_3": "年付方案价格更优",
+          "AI_PLANS_INTRO": "基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备，团队版每月 1000GB 支持 20 台设备。年付价格分别为 ¥150、¥350 和 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版和团队版中选择合适的套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统是否在支持范围内，查看对应客户端的适配说明。",
+          "AI_STEP_TEXT_3": "获取订阅链接后，按客户端配置文档导入并选择节点。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "灵活选择加速套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cqprykyy.com",
+    "host": "cqprykyy.com"
+  },
+  "file_hashes": {
+    "index.html": "59538d6ba03b9140b5208869925d24856dec9280a75d3e3df2c56ea6a261bef7",
+    "sitemap.xml": "862c04b78db4c7b3fe568819fdfd3e01879062d139e2f4cb4b61ea3bf6935b15",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6030d415dbc28f435593b1a3a006f720fe4ec79ec13a8808f5deeeca4ff03df6",
+    "robots.txt": "848f0862b3479d3122a108dfe92fd79c8b40f01f4fde2e57270dd050b4b2f86d",
+    "1095a57159d107df589edd05ff03b5bf.txt": "fd75780aeadf887e4568754dd4ce00a2b9709043c7905e05e8969dfef9ca96aa"
+  },
+  "revision": "fe96547398a58d69f868d634e4590ceff87840502eeb4d66de8a011a57a68dd1"
+}
